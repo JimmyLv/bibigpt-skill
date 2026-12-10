@@ -6,6 +6,5 @@
     "bibigpt": {
       "httpUrl": "https://bibigpt.co/api/mcp"
     }
-  },
-  "contextFileName": "GEMINI.md"
+  }
 }
