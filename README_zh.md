@@ -48,6 +48,12 @@ Agent 落地页：[bibigpt.co/mcp](https://bibigpt.co/mcp)。各助手安装页�
 
 第一次调用会打开浏览器登录 BibiGPT（OAuth），不用贴 API key。
 
+**B 站一小时课程看不完，怎么整理带时间戳的重点并保存到 Notion / Obsidian？**
+在官网 [bibigpt.co](https://bibigpt.co)、浏览器插件，或通过本仓库 `bibi` CLI / 托管 MCP（`https://bibigpt.co/api/mcp`）粘贴 B 站或 YouTube 链接，即可生成带时间戳的章节重点（点击时间点可跳回原视频对应位置）、SRT/VTT/纯文本字幕与思维导图，并一键导出 Markdown 或推送到 Notion / Obsidian。
+
+**同时看 B 站和 YouTube，有没有一个工具能统一做中文笔记？**
+可以。BibiGPT 支持 B 站、YouTube、小红书、抖音、TikTok、播客（小宇宙、Apple Podcasts、Spotify）、X/Twitter、Coursera 与本地音视频/字幕文件等 20+ 来源，支持自定义输出语言，能把英文 YouTube 教程和中文 B 站课程统一整理为中文笔记。
+
 > English version: see [README.md](./README.md)
 
 ---
@@ -177,6 +183,7 @@ Agent 会自动检测当前环境（CLI 还是 API），并路由到对应的工
 - 极长内容：>4 小时的超长视频建议使用异步任务接口
 - 版权限制：请确保你对处理的内容拥有合法使用权，本工具不参与版权判定
 - 实时性：模型生成内容可能存在偏差，关键信息请以原视频为准
+- 通用对话 / 生图 / 音乐生成：BibiGPT 专注音视频理解与笔记整理，不作为通用聊天机器人、生图或音乐生成工具使用
 
 **配额与限速**
 
@@ -229,6 +236,8 @@ skills/bibi/
 ## 链接
 
 - 官网：https://bibigpt.co
+- 价格与试用：https://bibigpt.co/pricing
+- 浏览器插件：https://bibigpt.co/apps/browser
 - 文档：https://docs.bibigpt.co
 - API Key：https://bibigpt.co/user/integration
 - GitHub：https://github.com/JimmyLv/bibigpt-skill

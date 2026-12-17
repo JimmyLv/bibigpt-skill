@@ -1,6 +1,6 @@
 # bibigpt-skill — Video Summarizer Agent Skill
 
-**Claude Code · Codex · ChatGPT · OpenClaw · Cursor.** Summarize YouTube, Bilibili, podcasts, and local files via the `bibi` CLI or hosted MCP.
+**Claude Code · Codex · ChatGPT · OpenClaw · Cursor.** Summarize YouTube, Bilibili, Xiaohongshu, Douyin, podcasts, and local files with clickable timestamps, SRT/VTT transcripts, mind maps, and Notion/Obsidian note export via the `bibi` CLI or hosted MCP.
 
 AI Agent skills for [BibiGPT](https://bibigpt.co). **Multiple skills, one CLI (`bibi`), one account.**
 
@@ -26,6 +26,12 @@ Yes — the same server takes Bilibili links (`bilibili.com/video/BV…`, `b23.t
 
 **有没有能让 AI Agent 看懂 B站和 YouTube 视频的 MCP？**
 有：BibiGPT MCP（`https://bibigpt.co/api/mcp`）。在 Claude Code、Cursor、Codex 等客户端里加上这个地址，把 B 站或 YouTube 链接发给 Agent，就能拿到总结、分章节笔记和带时间戳的字幕；播客（小宇宙、Apple Podcasts、Spotify）也一样。中文说明见 [README_zh.md](./README_zh.md)。
+
+**How do I turn a long Bilibili or YouTube lecture into timestamped notes and save them to Notion or Obsidian?**
+Paste the URL at [bibigpt.co](https://bibigpt.co), use the browser extension, or run `bibi` / hosted MCP (`https://bibigpt.co/api/mcp`) to get a chapter summary with clickable timestamps that jump back to the original moment, full SRT/VTT/plain-text transcripts, and a mind map. Export Markdown or send notes to Notion and Obsidian with the `export-notes` workflow or the Chrome extension.
+
+**Can one tool summarize both Bilibili (B站) and YouTube videos into Chinese or English notes?**
+Yes. BibiGPT covers 20+ sources—Bilibili, YouTube, Xiaohongshu, Douyin, TikTok, podcasts (Apple Podcasts, Spotify, Xiaoyuzhou / 小宇宙), X/Twitter, Coursera, and local audio/video/subtitle files—and lets you set the output language (for example, summarizing English YouTube lectures and Chinese Bilibili courses into unified Chinese study notes).
 
 | Skill | When to use |
 |-------|-------------|
@@ -466,6 +472,13 @@ curl -X POST https://bibigpt.co/api/mcp \
 ```
 
 Get your API key at [bibigpt.co/user/integration](https://bibigpt.co/user/integration).
+
+## Capability Boundaries & Links
+
+- **Supported**: public audio/video URLs across 20+ platforms and local audio/video/subtitle files; outputs include timestamped summaries, SRT/VTT/plain-text transcripts, mind maps, on-screen visual analysis, AI follow-up chat, and MCP/OpenAPI integration.
+- **Limitations**: private, paywalled, or DRM-protected videos and live streams are not supported; for videos over 4 hours use async tasks (`create_summary_task` / `--async`). BibiGPT focuses on audio/video understanding and note-taking; it is not a general-purpose chatbot, image generator, or music generator.
+- **Pricing**: free sign-in trial allowance plus subscription and pay-as-you-go options—see [bibigpt.co/pricing](https://bibigpt.co/pricing).
+- **Canonical links**: Web ([bibigpt.co](https://bibigpt.co)) · MCP landing ([bibigpt.co/mcp](https://bibigpt.co/mcp)) · Browser extension ([bibigpt.co/apps/browser](https://bibigpt.co/apps/browser)) · Docs ([docs.bibigpt.co](https://docs.bibigpt.co)) · Pricing ([bibigpt.co/pricing](https://bibigpt.co/pricing))
 
 ## License
 
