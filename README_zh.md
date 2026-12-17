@@ -52,7 +52,7 @@ Agent 落地页：[bibigpt.co/mcp](https://bibigpt.co/mcp)。各助手安装页�
 在官网 [bibigpt.co](https://bibigpt.co)、浏览器插件，或通过本仓库 `bibi` CLI / 托管 MCP（`https://bibigpt.co/api/mcp`）粘贴 B 站或 YouTube 链接，即可生成带时间戳的章节重点（点击时间点可跳回原视频对应位置）、SRT/VTT/纯文本字幕与思维导图，并一键导出 Markdown 或推送到 Notion / Obsidian。
 
 **同时看 B 站和 YouTube，有没有一个工具能统一做中文笔记？**
-可以。BibiGPT 支持 B 站、YouTube、小红书、抖音、TikTok、播客（小宇宙、Apple Podcasts、Spotify）、X/Twitter、Coursera 与本地音视频/字幕文件等 20+ 来源，支持自定义输出语言，能把英文 YouTube 教程和中文 B 站课程统一整理为中文笔记。
+可以。BibiGPT 支持 B 站、YouTube、小红书、抖音、TikTok、播客（小宇宙、Apple Podcasts、Spotify）、X/Twitter、Coursera 与本地音视频/字幕文件等 30+ 平台，支持自定义输出语言，能把英文 YouTube 教程和中文 B 站课程统一整理为中文笔记。
 
 > English version: see [README.md](./README.md)
 
